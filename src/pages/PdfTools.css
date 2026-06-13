@@ -1,0 +1,47 @@
+/* PdfTools.css */
+.tools-page { max-width: 1200px; margin: 0 auto; padding: 40px 20px 80px; }
+.tools-page-header { text-align: center; margin-bottom: 40px; }
+.tools-page-header h1 { font-size: 36px; font-weight: 700; color: #0f172a; margin-bottom: 8px; }
+.tools-page-header p { color: #64748b; font-size: 16px; margin-bottom: 20px; }
+.tools-search {
+  width: 100%;
+  max-width: 440px;
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.tools-search:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+
+.cat-section { margin-bottom: 40px; }
+.cat-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+  border-left: 4px solid #2563eb;
+  padding-left: 12px;
+}
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.cat-tool-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  text-decoration: none;
+  transition: box-shadow 0.15s, border-color 0.15s, transform 0.15s;
+}
+.cat-tool-card:hover { box-shadow: 0 4px 16px rgba(37,99,235,0.1); border-color: #93c5fd; transform: translateY(-1px); }
+.cat-tool-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+.cat-tool-card h3 { font-size: 14px; font-weight: 600; color: #0f172a; margin: 0 0 2px; }
+.cat-tool-card p { font-size: 12px; color: #64748b; margin: 0; line-height: 1.4; }
+.tools-empty { text-align: center; padding: 60px; color: #94a3b8; font-size: 16px; }

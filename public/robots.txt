@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Block admin/api routes from crawling
+Disallow: /api/
+Disallow: /uploads/
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
